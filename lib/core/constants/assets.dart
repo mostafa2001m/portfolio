@@ -12,6 +12,7 @@ class AppAssets {
   static const String firebaseIcon = 'assets/skills/ic_firebase.png';
   static const String googlePlay = 'assets/skills/ic_google_play.png';
   static const String springbootIcon = 'assets/skills/ic_spring_boot.png';
+  static const String azureDevOpsIcon = 'assets/skills/ic_azure_devops.png';
   static const String uiUxIcon = 'assets/skills/ic_ui_ux.png';
   static const String versionControlIcon =
       'assets/skills/ic_version_control.png';
@@ -19,6 +20,7 @@ class AppAssets {
 //experiences
   static const String companyIcon = 'assets/experiences/ic_company.png';
   static const String codeIcon = 'assets/experiences/ic_coding.png';
+  static const String makeWorkFlowIcon = 'assets/experiences/ic_mwf.png';
   static const String indexIcon = 'assets/experiences/ic_index.png';
   static const String materialInsightsIcon =
       'assets/experiences/ic_material_insights.png';
@@ -38,6 +40,8 @@ class AppAssets {
   static const String eSurveyIcon = 'assets/projects/e_Survey.png';
   static const String falconFastFoodIcon =
       'assets/projects/falcon_fast_food.png';
+  static const String naqiEssIcon = 'assets/projects/ic_naqi.png';
+  static const String qtbIcon = 'assets/projects/ic_qtb.png';
 
 //contact
   static const String githubIcon = 'assets/contact_me/ic_github.png';

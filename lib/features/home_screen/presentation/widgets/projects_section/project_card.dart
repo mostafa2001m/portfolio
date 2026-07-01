@@ -89,30 +89,33 @@ class ProjectCard extends StatelessWidget {
                                 backgroundColor: AppColors.white200,
                                 borderColor: project.color,
                                 textColor: project.color)),
-                        MainButton(
-                            buttonText: "View project",
-                            onPressed: () {
-                              if (project.googlePlayLink.isEmpty &&
-                                  project.appStoreLink.isEmpty) {
-                                showDialog(
-                                  context: context,
-                                  barrierColor: Colors.transparent,
-                                  builder: (context) =>
-                                      PremiumImageGalleryDialog(
-                                    assetPaths: project.images,
-                                    initialIndex: 0,
-                                    title: project.name,
-                                  ),
-                                );
-                              } else {
-                                controller.isProjectPressed = true;
-                                controller.selectedProject = project;
-                                controller.update(['home_screen']);
-                              }
-                            },
-                            buttonStyle: Primary()
-                                .medium
-                                .copyWith(backgroundColor: project.color))
+                        if (project.googlePlayLink.isNotEmpty ||
+                            project.appStoreLink.isNotEmpty ||
+                            project.images.isNotEmpty)
+                          MainButton(
+                              buttonText: "View project",
+                              onPressed: () {
+                                if (project.googlePlayLink.isEmpty &&
+                                    project.appStoreLink.isEmpty) {
+                                  showDialog(
+                                    context: context,
+                                    barrierColor: Colors.transparent,
+                                    builder: (context) =>
+                                        PremiumImageGalleryDialog(
+                                      assetPaths: project.images,
+                                      initialIndex: 0,
+                                      title: project.name,
+                                    ),
+                                  );
+                                } else {
+                                  controller.isProjectPressed = true;
+                                  controller.selectedProject = project;
+                                  controller.update(['home_screen']);
+                                }
+                              },
+                              buttonStyle: Primary()
+                                  .medium
+                                  .copyWith(backgroundColor: project.color))
                       ],
                     ),
                     // MainText(

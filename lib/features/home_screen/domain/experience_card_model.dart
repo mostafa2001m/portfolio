@@ -20,6 +20,27 @@ class ExperienceCardModel {
   static List<ExperienceCardModel> generateExperienceCards() {
     return [
       ExperienceCardModel(
+  companyName: "MAKE WORK FLOW",
+  position: "Senior Software Developer",
+  duration: "Aug 2025 - Present",
+  image: AppAssets.makeWorkFlowIcon,
+  description: '''
+At MAKE WORK FLOW, I played a pivotal role in building and scaling the technical team from its early stages, contributing to foundational processes and hiring. I led a cross-functional team, ensuring high productivity and seamless collaboration across diverse technical backgrounds.
+
+I spearheaded the design and delivery of a flagship AI assistant application, which provided significant measurable value by automating client workflows and enhancing operational efficiency. Beyond application development, I managed customer success by building strong client relationships and ensuring a high-quality user experience.
+
+A core part of my role involved implementing and maintaining robust solutions using Azure DevOps services to support both internal development lifecycles and complex client projects.
+''',
+  technologies: [
+    "Flutter",
+    "Azure DevOps",
+    "AI Integration",
+    "Automation",
+    "Team Leadership",
+    "Workflow Optimization"
+  ],
+),
+      ExperienceCardModel(
         companyName: "Material Insights",
         position: "Mobile Developer",
         duration: "Jan 2025 - Aug 2025",

@@ -28,6 +28,45 @@ class ProjectCardModel {
   static List<ProjectCardModel> generateProjectCards() {
     return [
       ProjectCardModel(
+        name: "Naqi ESS",
+        company: 'Index',
+        description:
+            "I developed and managed the Naqi ESS application, a specialized employee self-service platform designed to streamline internal HR operations and administrative tasks[cite: 1]. I focused on the end-to-end mobile development process, including secure certificate signing and configuration for iOS and Android deployment[cite: 1].",
+        image: AppAssets.naqiEssIcon,
+        color: AppColors.naqiColor,
+        features: [
+          "Employee profile management",
+          "Digital workflow automation",
+          "Secure certificate-based authentication",
+          "Automated leave and request tracking",
+          "Real-time company announcements",
+          "Cross-platform iOS and Android support",
+        ],
+        googlePlayLink:
+            'https://play.google.com/store/apps/details?id=com.naqiess.app&pcampaignid=web_share',
+        appStoreLink: 'https://apps.apple.com/us/app/naqi-ess/id6760727718',
+        images: [],
+      ),
+      ProjectCardModel(
+        name: "QTB",
+        company: 'Freelance',
+        description:
+            "I designed and developed QTB, a comprehensive Quran studying platform tailored for high-performance educational sessions. The app facilitates seamless learning through integrated voice and video communication, specifically optimized to handle high-concurrency group sessions while maintaining stability under challenging device conditions like low battery or poor network connectivity.",
+        image: AppAssets.qtbIcon,
+        color: Color(0xFF9D4EDD), // Using the hex color you requested
+        features: [
+          "Interactive voice and video lessons",
+          "Large-scale group video sessions",
+          "Adaptive streaming for low network quality",
+          "Battery-optimized performance modes",
+          "Real-time educational communication tools",
+          "Freelance end-to-end development",
+        ],
+        googlePlayLink: '',
+        appStoreLink: '',
+        images: [],
+      ),
+      ProjectCardModel(
         name: "Tick.It",
         company: 'Material Insights',
         description:

@@ -61,6 +61,12 @@ class SkillButtonModel {
         skillDescription:
             "During my previous role, I began learning Spring Boot to expand my backend development skills. I successfully developed my first fully functional web service using Spring Boot, which was integrated into a mobile application for real-time data exchange. This experience taught me the foundations of RESTful service development, request/response handling, security, and connecting with databases—all of which have enhanced my understanding of backend systems and API design.",
       ),
+      SkillButtonModel(
+        skillName: "Azure DevOps",
+        skillIconPath: AppAssets.azureDevOpsIcon,
+        skillDescription:
+            "I have extensive experience managing the Azure DevOps ecosystem, specifically in tailoring project management workflows and automation. I specialize in configuring custom process settings, implementing complex board styling rules, and managing project wikis to optimize team productivity. My work often involves integrating these workflows with automated systems, such as synchronizing data between Azure Boards and backend services to ensure a seamless development lifecycle.",
+      ),
     ];
   }
 }

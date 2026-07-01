@@ -35,6 +35,7 @@ class AppColors {
 
   static const Color falconsColor = Color(0xFFD3B62B);
   static const Color matInsightColor = Color(0xFFFF5000);
+  static const Color naqiColor = Color(0xFF34BBCC);
   static const Color zwapitColor =
       Color(0xFF0055D4); // Use this instead of _primary900
   static const Color necleEssColor = Color(0xFF02AA9D);
